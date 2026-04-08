@@ -28,7 +28,7 @@ This lab replicates the process of triaging IDS alerts and investigating network
 | Firewall | pfSense |
 | IDS | Suricata |
 | Attacker Machine | Kali Linux |
-| Analysis Tools | Wireshark, Splunk |
+| Analysis Tools | Wireshark |
 | Virtualization | VirtualBox |
 | Network Type | segmented virtual network |
 
@@ -42,10 +42,6 @@ pfSense Firewall
 Suricata IDS
 |
 Target VM
-
-Logs → Splunk
-
-Packet Capture → Wireshark
 
 
 ---
